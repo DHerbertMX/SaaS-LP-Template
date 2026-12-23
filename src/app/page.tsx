@@ -5,7 +5,6 @@ import { LogoTicker } from "@/sections/LogoTicker";
 import { ProductShowcase } from "@/sections/ProductShowcase";
 import { Services } from "@/sections/Services";
 import { Projects } from "@/sections/Projects";
-import { CheckinShowcase } from "@/sections/CheckinShowcase";
 import { MimikaShowcase } from "@/sections/MimikaShowcase";
 import { Testimonials } from "@/sections/Testimonials";
 import { Faq } from "@/sections/Faq";
@@ -37,7 +36,6 @@ export default function Home() {
       <ProductShowcase />
       <Services />
       <Projects />
-      <CheckinShowcase />
       <MimikaShowcase />
       <Testimonials />
       <Faq />

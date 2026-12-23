@@ -143,7 +143,7 @@ export const contactInfo = {
 export const siteConfig = {
   name: "Herzago",
   url: "https://www.herzago.com",
-  title: "Herzago | Desarrollo web",
+  title: "Páginas web en Tampico | Herzago",
   description:
     "Creamos tu página web en Tampico, Madero y Altamira: landing pages, tiendas online, catálogos de productos y sistemas a medida. Cotiza gratis por WhatsApp.",
   keywords: [
