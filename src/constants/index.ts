@@ -180,7 +180,6 @@ export const navLinks = [
   { href: "/#proyectos", label: "Proyectos" },
   { href: "/#clientes", label: "Clientes" },
   { href: "/timbrex", label: "Timbrex" },
-  { href: "/reloj-checador", label: "Checkin" },
   { href: "/#contacto", label: "Contacto" },
 ];
 
